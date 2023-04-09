@@ -27,13 +27,14 @@ You must know about the importance of puzzles in banking exam. It covers a key w
           - daily 7 puzzle & 7 seating arrangement and daily 1 mock.
 
 
-# For Mains - coding decoding & distance direction in day 1 
+# For Mains 
+          - coding decoding & distance direction in day 1 
           - blood relation & in-output on next day(2). 
 		  - Alphanumeric series in last 10 days
           - managed to solve only 3-4 puzzles in a week.
 
 # Note-
-          Prepare all the 4 subjects daily, and be consistent on your study.
+Prepare all the 4 subjects daily, and be consistent on your study.
 
 
 Practice certain topics very frequently like: 
@@ -100,7 +101,7 @@ https://ambitiousbaba.com/logical-reasoning-quiz/
 https://www.youtube.com/playlist?list=PLZzdPAqxrmiwqkgpzctFDJ-KLmTYPuSmV
 
 
-## Fix the number of questions you will be solving (at least 15-20 every day). It will help you enormously during the exam.
+          Fix the number of questions you will be solving (at least 15-20 every day). It will help you enormously during the exam.
 
 
 # Quant-
@@ -110,6 +111,17 @@ https://www.youtube.com/playlist?list=PLZzdPAqxrmiwqkgpzctFDJ-KLmTYPuSmV
          * Remember tables up to 25 at least.
          * Remember squares (up to 30) and cubes (up to 20). After remembering these, practice short tricks for evaluating squares (up to 125), square roots, and cube roots,
          * Remember Fraction to percentage values.
+
+## Pre Requistes
+            ==> Table s till 20
+
+            ==> Squares till 50 (1-100)
+
+            ==> Cubes till 30
+
+            ==> Percentanges to Fractions (for  Di calulation) (Upto 25 at least)
+
+
 
 These are the basic practice you must do before going to the next step.
 
@@ -180,6 +192,87 @@ If Paper is tough, it will be tough for everyone. So don't panic. Keep practicin
         be afraid of failures just keep trying and feel free. So I would like to advise all the candidates to keep calm and confident 
         and must prepare well and focus on their studies. Besides studies, candidates should eat healthily and sleep well. 
         They should believe in their preparation and do their best. And this is the exact message I want to leave aspirants with wishing them the best of luck.-
+
+#  WAYS TO GENERATE SPEED 
+
+1. MULTIPLICATION PRACTICE EVERYDAY
+
+--> MULTIPLICATION max 20 minutes every day
+   23  12  45  32  98
+   53   219 636  2385 
+	*    *   *     *                       
+
+
+
+     (23)3
+    
+     => 529 X23
+     => (529X20) +(529 X3)
+   
+     => 10580
+       1587
+-----------------------
+        12167
+-------------------------------
+
+--> ONE PROBLEM SO MANY SOLUTIONS
+     Different ways
+   
+1
+   34x36
+     1224
+2
+   17x72
+3
+    68x18
+4
+   102x12
+   
+      (100X12) +(2x12) = 1224
+   
+      1224
+5
+    34 X36
+          (=)Addition=10)
+     21224
+
+
+2. BREAKING THE NUMBERS TECHNIQUE
+3. CONSISTENCY IN THE DAILY THINGS
+4. MORE MENTAL CALCULATION LESS PEN-PAPER
+5. PUSH YOUR MIND IN THE MOCKS
+
+
+
+####################################
+
+# Daily routine (bar bar Practice)
+* Simplification (10)  # 5 Marks
+* Approximation(10)
+* Missing Number Series (5)
+* Wrong Number Series (5)
+* Arithmetic Questions (5 each from 3 different topics)
+* Quadratic Equations 5
+* 3 sets of DI (2 Easy and 1 Moderate)
+* 5 Puzzles (All should be different)
+* Coding decoding 5
+* 2 Input Output
+* syllogism 5
+* 5 Direction Sense
+* blood relation 5
+* reading comprehension 2
+* 2 Editorial Topics Reading
+* Square cubes tables percentage..
+
+12-1pm GA video study IQ
+Weekend notes (gourav sir)
+15min quiz
+1pm lunch
+3pm mock test
+7:30-8:30pm mock test anylisis
+9-10:30pm high level questions mains
+11pm (newspaper )
+Tick complete or not
 
 
 
