@@ -1,9 +1,9 @@
 Welcome to the Banking-Exam wiki!
 
-############## Some important tips to clear the exam 
+### Some important tips to clear the exam 
 
 * Make a timetable for each subject. Follow this timetable created by you daily. Because every topic is important for you in the exam, so give equal time to all subjects.
-* Questions related to current affairs and general knowledge are also asked in bank exams, for the preparation of this, you should read English newspapers daily. It will solve two purposes one Current Affairs and the other, reding habit for help in English Section.
+* Questions related to current affairs and general knowledge are also asked in bank exams, in preparation for this, you should read English newspapers daily. It will solve two purposes one Current Affair and the other, is the reading habit for help in English Section.
 * Before preparing for the exam, understand the exam pattern. If you understand the exam pattern once, then you will be able to prepare for the exam in a very good way.
 * Take a self-test, it will let you know whether you are ready for the exam or not, that is how much you have prepared for the exam. And the section in which you have not been prepared, you will know through this self-test.
 * Before the exam and during the exam, maintain your self-confidence. Because many times we get very tense about the exam, due to which we leave the questions we know, so do not let the tension dominate you.
@@ -109,7 +109,9 @@ Remember tables up to 25 at least.
 Remember squares (up to 30) and cubes (up to 20). After remembering these, practice short tricks for evaluating squares (up to 125), square roots, and cube roots,
 Remember Fraction to percentage values.
 
-# These are the basic practice you must do before going to the next step.
+* 
+***
+ These are the basic practice you must do before going to the next step.
 
 After you have done all this, then start solving 20 simplifications questions on a daily basis (all of the above pre-requisites will help in this).
 Also, practice the Missing and Wrong number series (15 ques. each) daily.
