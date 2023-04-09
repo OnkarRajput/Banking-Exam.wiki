@@ -10,20 +10,21 @@ Welcome to the Banking-Exam wiki!
 * If you focus daily on all the important tips given, then you will definitely be able to achieve success in the SBI Clerk Examination.
 
 # Giving mock tests is a very important part of the preparation.
-* Toughen your weaker section.
-* Examine the syllabus and mark out the most important topics for last-minute revision.
+# Toughen your weaker section.
+# Examine the syllabus and mark out the most important topics for last-minute revision.
 # Note: 
 It is important to practice with the mocks whose level is similar to the level of the actual exam because the level of questions in the Prelims examination is easy and cut-offs are high.
 Giving mock tests for prelims which have high-level mains question in pre mock can demotivate you.
 
-## Section-wise Preparation Strategy:
+# Section-wise Preparation Strategy:
 
 Reasoning, English, quantitative aptitude are the main pillars of the Prelims examination. You need to have a command on these subjects. For the Prelims exam, you don’t need to practice tough and lengthy questions because in prelims very easy questions are asked. They just try to test your speed there in the Prelims.
 
-## Reasoning-
+# Reasoning-
 You must know about the importance of puzzles in banking exam. It covers a key weightage in the reasoning section of the Banking exams. Just solve 2-3 puzzles & seating arrangements and practice 15-20 miscellaneous questions daily 
 
-* For pre- daily 7 puzzle & 7 seating arrangement and daily 1 mock.
+# For pre- 
+          - daily 7 puzzle & 7 seating arrangement and daily 1 mock.
 
 
 # For Mains - coding decoding & distance direction in day 1 
@@ -31,154 +32,154 @@ You must know about the importance of puzzles in banking exam. It covers a key w
 		  - Alphanumeric series in last 10 days
           - managed to solve only 3-4 puzzles in a week.
 
-Note- Prepare all the 4 subjects daily, and be consistent on your study.
+# Note-
+          Prepare all the 4 subjects daily, and be consistent on your study.
 
 
-Practice certain topics very frequently like DI, Puzzles, Approximation, Simplification. Banking exams are more or less based on the same pattern every year.
-Develop a mental clock and always be aware of time. 	
+Practice certain topics very frequently like: 
+         * DI, Puzzles, Approximation, Simplification. Banking exams are more or less based on the same pattern every year.
+         * Develop a mental clock and always be aware of time. 	
 
-Clear all basics and follow the method of solving you are comfortable with. I followed Ankush Lamba, Akhansha Pandey and Banker's point. Practise puzzle daily.
+         *  Clear all basics and follow the method of solving you are comfortable with. I followed Ankush Lamba, Akhansha Pandey and Banker's point. Practise puzzle daily.
 
 # Source- 
 Ankush Lamba from unacademy & Reasoning Bank Po chapterwise by Kiran Prakashan. 
 
 # reasoning questions
-1). ALPHA NUMERICAL SERIES QUIZ : You will get at least 5 questions from Alpha Numerical Series in one of IBPS, SBI and RBI PO & clerk prelims and Mains exam.
+## 1). ALPHA NUMERICAL SERIES QUIZ : 
+You will get at least 5 questions from Alpha Numerical Series in one of IBPS, SBI and RBI PO & clerk prelims and Mains exam.
 https://ambitiousbaba.com/alpha-numerical-series-quiz/
 
-2). BLOOD RELATION : You will get at least 5 questions from Blood relation in one of IBPS, SBI and RBI PO & clerk prelims and Mains exam.
+## 2). BLOOD RELATION : 
+You will get at least 5 questions from Blood relation in one of IBPS, SBI and RBI PO & clerk prelims and Mains exam.
 https://ambitiousbaba.com/blood-relation-quiz/
 
-3). BOX BASED PUZZLE 
+## 3). BOX BASED PUZZLE 
 https://ambitiousbaba.com/box-based-puzzle-quiz/
 
-DAY BASED PUZZLE
+## 4). DAY BASED PUZZLE
 https://ambitiousbaba.com/day-based-puzzle-quiz/
 
-CIRCULAR ARRANGEMENT 
+## 5). CIRCULAR ARRANGEMENT 
 At least 4-5 Questions related to Circular Arrangement Based Puzzle appears in IBPS, SBI, and RBI PO and clerk Prelims and Mains exam. 
 https://ambitiousbaba.com/circular-arrangement-quiz/
 
-CODING AND DECODING
+## 6). CODING AND DECODING
 will help you in all Banking, Insurance, Railways, SSC exams, etc.
 https://ambitiousbaba.com/coding-and-decoding-quiz/
 
-DATA SUFFICIENCY 
+## 7). DATA SUFFICIENCY 
 https://ambitiousbaba.com/data-sufficiency-quiz/
 
-DIRECTION SENSE
+## 8). DIRECTION SENSE
 https://ambitiousbaba.com/direction-sense-quiz/
 
-FLOOR BASED SEATING ARRANGEMENT
+## 9). FLOOR BASED SEATING ARRANGEMENT
 https://ambitiousbaba.com/floor-based-seating-arrangement-quiz/
 
-INPUT-OUTPUT
+## 10). INPUT-OUTPUT
 https://ambitiousbaba.com/input-output-quiz/
 
-INEQUALITY
+## 11). INEQUALITY
 https://ambitiousbaba.com/inequality-quiz/
 
-MONTH BASED PUZZLE
+## 12). MONTH BASED PUZZLE
 https://ambitiousbaba.com/month-based-puzzle-quiz/
 
-LINEAR ARRANGEMENT
+## 13). LINEAR ARRANGEMENT
 https://ambitiousbaba.com/linear-arrangement-quiz/
 
-SYLLOGISM QUIZ
+## 14). SYLLOGISM QUIZ
 https://ambitiousbaba.com/syllogism-quiz/
 
-LOGICAL REASONING
+## 14). LOGICAL REASONING
 https://ambitiousbaba.com/logical-reasoning-quiz/
 
 
-
-
-# Fix the number of questions you will be solving (at least 15-20 every day). It will help you enormously during the exam.
-
-
-==> Reasoning usefull YT links:
+# Reasoning usefull YT links:
 https://www.youtube.com/playlist?list=PLZzdPAqxrmiwqkgpzctFDJ-KLmTYPuSmV
 
 
+## Fix the number of questions you will be solving (at least 15-20 every day). It will help you enormously during the exam.
 
-## Quant-
-# To increase speed in Quant, you can do the following:
 
-On a daily basis, create 25 ques. each of addition, subtraction, multiplication, and division and try to solve them fast.
-Remember tables up to 25 at least.
-Remember squares (up to 30) and cubes (up to 20). After remembering these, practice short tricks for evaluating squares (up to 125), square roots, and cube roots,
-Remember Fraction to percentage values.
+# Quant-
+         # To increase speed in Quant, you can do the following:
 
-* 
-***
- These are the basic practice you must do before going to the next step.
+         * On a daily basis, create 25 ques. each of addition, subtraction, multiplication, and division and try to solve them fast.
+         * Remember tables up to 25 at least.
+         * Remember squares (up to 30) and cubes (up to 20). After remembering these, practice short tricks for evaluating squares (up to 125), square roots, and cube roots,
+         * Remember Fraction to percentage values.
+
+These are the basic practice you must do before going to the next step.
 
 After you have done all this, then start solving 20 simplifications questions on a daily basis (all of the above pre-requisites will help in this).
 Also, practice the Missing and Wrong number series (15 ques. each) daily.
 After this solve questions from Arithmetic.
 Practice as many questions,
 
-For pre and mains both-
-Daily Simplification -20
-Daily Approximation -20
-Daily Quadratic equations -20
-Daily Number series -20
-Daily Di - 5 set
-and daily 1 mock
+# For pre and mains both-
+            Daily Simplification -20
+            Daily Approximation -20
+            Daily Quadratic equations -20
+            Daily Number series -20
+            Daily Di - 5 set
+            and daily 1 mock
 
 Clear your basics and practice as much as you can. I followed Sumit sir and Amar sir. Clear all concepts of arithmetic. Practise DI daily.
 
-==> Quantitative Aptitude usefull YT links:
+# Quantitative Aptitude usefull YT links:
 https://www.youtube.com/playlist?list=PLZzdPAqxrmixm80AaEDg-UnS_UcXieJcr
 
-## English- 
-* Daily practice RC, jumbles, sentence correction, errors, etc. 
-* Do grammar from any faculty and read Hindu editorial daily. Reading editorial is a must. For grammar I followed Nimisha Bansal ma'am.
-* And English is the thing you can't read after prelims…all you can do is give mocks and strengthen your grammar part. Because most of the questions are based on grammar.
-* grammar pdf (best) which you can find from bankexamstoday.
+# English- 
+            * Daily practice RC, jumbles, sentence correction, errors, etc. 
+            * Do grammar from any faculty and read Hindu editorial daily. Reading editorial is a must. For grammar I followed Nimisha Bansal ma'am.
+            * And English is the thing you can't read after prelims…all you can do is give mocks and strengthen your grammar part. Because most of the questions are based on grammar.
+            * grammar pdf (best) which you can find from bankexamstoday.
 
-Cloze Test quiz
+# Cloze Test quiz
 https://ambitiousbaba.com/cloze-test-quiz/
 
 
 
 
-## GA- 
-Ashish Gautam sir on YouTube & testzone mock drill (free PDF and mocks) . Prepare it from the very first day. Just prepare last 4 months in very deep of the news.
+# GA- 
+            Ashish Gautam sir on YouTube & testzone mock drill (free PDF and mocks) . Prepare it from the very first day. Just prepare last 4 months in very deep of the news.
+            Follow any two sources. I followed Studyiq and Ashish sir of Adda 247.
 
-## Mock test- 
-Practicemock is a must. You can add testzone and gradeup with it. You should attempt atleast 1 mock eveyday. Attempt 2 mocks from two weeks before the exam.
-
-GA- Follow any two sources. I followed Studyiq and Ashish sir of Adda 247.
+# Mock test- 
+            Practicemock is a must. You can add testzone and gradeup with it. You should attempt atleast 1 mock eveyday. Attempt 2 mocks from two weeks before the exam.
 
 
-## Prelims:
+
+
+# Prelims:
 Remember in prelims, speed is the key to success.
 Looking at the current exams conducted by IBPS, one thing is clear that Prelims level will be easy which results in High Cutoff. 
 Don't get demotivated looking at the cutoff because level of exams are easy nowadays. The Most important thing in Today's scenario is Mocks.
 If you have just started your preparation then 1st thing you should do is to give 2–3 Good Mocks. You will get to know your preparation level. Now, clear your basics from any book or any Youtube channel (
 Give as many mocks as possible. Analyse the Mock and check three things.
-* Questions you left
-* Questions you did not answered correctly
-* Questions you answered but took too much time
+            * Questions you left
+            * Questions you did not answered correctly
+            * Questions you answered but took too much time
 Now, Check the solution and solve the entire paper again. There are some questions that are meant to be left. You should learn the art of leaving time consuming questions. 
 Don't take it on your ego, every answer gives you 1 mark so what's the point of giving too much time to a single question.
 
-## Mains:
+# Mains:
 You have to read last 6 months current affairs, that's all. You will be able to attempt 90% questions by doing this. 10% is for Static GK which you can leave if you don't have enough time.
  In Mains, There will be a lot of DIs in Quant and you will find some new topics in reasoning like Machine Input Output and Critical Reasoning. 
 If Paper is tough, it will be tough for everyone. So don't panic. Keep practicing, Keep Giving Mocks, Keep Analysing and take care of yourself. You will definitely clear
 
-* GA- Follow any two sources. I followed Studyiq and Ashish sir of Adda 247
-* For rest of the subjects follow the same strategy.
-* Mock - Practicemock is a must. If you want you can add oliveboard.
-* Remember in mains, conceptual clarity is the key to success, speed is not the key. You will get ample amount of time.
+    * GA- Follow any two sources. I followed Studyiq and Ashish sir of Adda 247
+    * For rest of the subjects follow the same strategy.
+    * Mock - Practicemock is a must. If you want you can add oliveboard.
+    * Remember in mains, conceptual clarity is the key to success, speed is not the key. You will get ample amount of time.
 
-Advise to aspirants - 
-Stress does not help you. Fear pulls you back. I realized soon enough that not everything in life can be controlled & I never 
-be afraid of failures just keep trying and feel free. So I would like to advise all the candidates to keep calm and confident 
-and must prepare well and focus on their studies. Besides studies, candidates should eat healthily and sleep well. 
-They should believe in their preparation and do their best. And this is the exact message I want to leave aspirants with wishing them the best of luck.-
+# Advise to aspirants - 
+        Stress does not help you. Fear pulls you back. I realized soon enough that not everything in life can be controlled & I never 
+        be afraid of failures just keep trying and feel free. So I would like to advise all the candidates to keep calm and confident 
+        and must prepare well and focus on their studies. Besides studies, candidates should eat healthily and sleep well. 
+        They should believe in their preparation and do their best. And this is the exact message I want to leave aspirants with wishing them the best of luck.-
 
 
 
