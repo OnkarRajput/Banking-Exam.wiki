@@ -276,6 +276,10 @@ Tick complete or not
 
 
 
+#####################################################################
+# IBPS PO Mock Test 2023
 
+#Link:
+https://www.oliveboard.in/ibps-po-mock-test/?ref=Googibpspo&utm_source=google&utm_medium=search&utm_campaign=dl-ibps-po&gclid=Cj0KCQjwxMmhBhDJARIsANFGOSsXITRYZnMa6lrc1nzyDc-j0XYM04urch6_7RLCldKso_Kki54xUtgaAhzAEALw_wcB 
 
 
