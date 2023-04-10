@@ -283,3 +283,19 @@ Tick complete or not
 https://www.oliveboard.in/ibps-po-mock-test/?ref=Googibpspo&utm_source=google&utm_medium=search&utm_campaign=dl-ibps-po&gclid=Cj0KCQjwxMmhBhDJARIsANFGOSsXITRYZnMa6lrc1nzyDc-j0XYM04urch6_7RLCldKso_Kki54xUtgaAhzAEALw_wcB 
 
 
+#####################
+
+# English:-
+ 1. Daily read 1 editorial (the hindu, the Indian Express, or any education blog). Read at least 1 hr for a day. And daily learn 5 vocabulary and revise that vocab weekly, monthly.
+
+And daily do 5- fillers, 1 RC, 2- sentence arrangements, 5- spelling errors, 5- error , 1- cloze test, 1- Parajumbles. And after that take 1 section test. And if you have any doubt about any topic so watch vishal parihaar sir video in bankers way channel.
+
+# Aptitude:-
+ 10- simplification, 10- approximation, 10- both wrong and missing series, 5- quadratic, 5- D. I, 15 mix Airthemetic section. And also learn square, cube, percentage value, table. And write daily. And watch YouTube class on arun singh rawat sir in bankers way channel. They also start crash course.
+
+# Reasoning-
+ Do 5 puzzle daily, 5,5 question of each topic. And watch you tube class on punit sir
+
+Attempt quizzes in gradeup, adda247, practice mock, testbook.
+
+Daily give one mock test and analysis that very well. Daily cover current affairs. And make to do list on the daily basis and tick them so you will also track your performance. That enough but remember that do this things daily. Do more and more question because practice is the key to success
