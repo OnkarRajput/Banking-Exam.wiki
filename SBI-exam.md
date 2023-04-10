@@ -21,7 +21,7 @@ Based on the previous year papers, here is a breakup of the questions from the t
             Phrase replacement - around 6 questions
             Error Detection - up to 5 questions
             I
-# mportant Topics in the Numerical Ability Section:
+# Important Topics in the Numerical Ability Section:
 
             Simplification and approximation - up to 5 questions
             Number Series (missing numbers and identifying the wrong number) - around 5 questions
